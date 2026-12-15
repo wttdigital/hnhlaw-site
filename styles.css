@@ -251,3 +251,12 @@ button.ham{background:none;border:none;}
 .fcopy{color:#9aabc4;}
 .fpow{color:#9aabc4;}
 .fdis{color:#9aabc4;}
+
+/* #155 mobile tap targets (2026-12-05): header phone/email 40px, footer links 32px (+list spacing), in-page phone links ~40px tall on phones */
+@media (max-width:768px){
+  .logo-contact a{display:block;padding:8px 0;line-height:24px;}
+  .logo-contact{gap:0 !important;}
+  footer a{display:inline-block;padding:6px 0;line-height:20px;}
+  .logo-contact{font-size:13px;}
+  main a[href^="tel:"],section a[href^="tel:"]{display:inline-block;padding:12px 0;}
+}
